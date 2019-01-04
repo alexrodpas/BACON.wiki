@@ -4,7 +4,7 @@
 
 BACON is a prototype of an **automatic poetry generator with (a basic version of linguistic style transfer)**: it writes original, meaningful poetry in the style of any given author, with a quality and resemblance high enough as to be indistinguishable from the existing works of such author. The name is coined after Sir Francis Bacon who, according to some, was who actually wrote William Shakespeare’s plays.
 
-The application of artificial neural networks to the problem of style transfer has been implemented successfully for paintings by Gatys, Ecker, and Bethge (2015). Linguistic style transfer for prose works has been recently explored for example in Ficler and Gold- berg (2017), Xu et al. (2012).
+The application of artificial neural networks to the problem of style transfer has been implemented successfully for paintings by Gatys, Ecker, and Bethge (2015). Linguistic style transfer for prose works has been recently explored for example in Ficler and Goldberg (2017), Xu et al. (2012).
 
 BACON approaches the problem of automatic poetry generation with linguistic style transfer by splitting the solution in two components:
 
